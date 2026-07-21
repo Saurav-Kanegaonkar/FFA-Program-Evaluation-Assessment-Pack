@@ -6,7 +6,7 @@ This repository contains a reproducible, non-web program evaluation analysis pac
 
 ## Validation
 
-- Source-style CSVs: generated, 7 CSV files and 4,763 data rows.
+- Source-style CSVs: generated, 7 CSV files and 4,660 data rows.
 - Analysis outputs: generated, 6 output files in `analysis/outputs/`.
 - Rendered evidence images: generated, 3 PNG files in `docs/images/`.
 - GitHub repository: public and pushed to `Saurav-Kanegaonkar/FFA-Program-Evaluation-Assessment-Pack`.
