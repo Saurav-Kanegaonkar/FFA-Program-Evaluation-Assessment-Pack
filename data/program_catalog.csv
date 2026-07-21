@@ -1,0 +1,9 @@
+program_id,program_name,strategic_priority,primary_outcome,target_goal_rate,target_gain,assessment_method,evaluation_owner,reporting_audience
+P01,Agriscience Fair Research Prep,Research readiness,experimental_design_confidence,0.72,12,pre/post survey plus rubric,Research and impact,Program directors
+P02,CDE/LDE Competition Readiness,Career and leadership development,career_skill_application,0.7,10,coach checklist plus participant survey,Education programs,Event staff and state advisors
+P03,Chapter Officer Leadership Institute,Student leadership,leadership_self_efficacy,0.76,11,Qualtrics pre/post instrument,Leadership development,Leadership team
+P04,SAE Planning Bootcamp,Work-based learning,sae_plan_completion,0.68,9,portfolio milestone extract,Work-based learning,Educators and chapter advisors
+P05,Teacher Advisor Evaluation Clinic,Educator capacity,assessment_plan_quality,0.74,8,advisor rubric plus workflow log,Educator support,Evaluation team
+P06,Alumni Mentor Connection Pilot,Community connection,mentor_touchpoint_completion,0.66,7,mentor log plus participant pulse,Alumni engagement,External partners
+P07,Grant-Funded Innovation Showcase,Program innovation,project_milestone_attainment,0.71,10,chapter submission plus rubric,Foundation programs,Funders
+P08,Classroom Assessment Support Series,Instructional support,formative_assessment_use,0.73,8,educator survey plus artifact review,Classroom resources,Curriculum stakeholders

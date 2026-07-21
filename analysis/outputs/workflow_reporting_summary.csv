@@ -1,0 +1,9 @@
+deliverable_type,items,median_cycle_time_days,on_time_rate,rework_rate,documentation_update_rate
+board-ready findings deck,20,10.5,0.7,0.1,0.6
+literature scan memo,24,8.0,0.875,0.167,0.75
+program director pulse report,20,5.5,0.85,0.15,0.6
+funder outcome table,21,4.0,0.905,0.238,0.524
+rubric coding QA,21,3.0,0.905,0.19,0.619
+survey launch QA,21,3.0,0.762,0.143,0.667
+data completeness exception log,14,2.0,0.714,0.286,0.714
+state advisor extract,27,2.0,0.852,0.259,0.481

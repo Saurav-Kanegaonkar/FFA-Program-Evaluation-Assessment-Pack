@@ -1,0 +1,9 @@
+program_id,program_name,target_goal_rate,responses,usable_responses,avg_pre_score,avg_post_score,avg_learning_gain,outcome_goal_rate,usable_response_rate,target_gap_points
+P08,Classroom Assessment Support Series,0.73,363,306,57.486,66.433,8.933,0.201,0.843,-52.89
+P03,Chapter Officer Leadership Institute,0.76,350,282,57.584,69.525,12.023,0.24,0.806,-52.0
+P05,Teacher Advisor Evaluation Clinic,0.74,331,281,57.988,67.332,9.107,0.269,0.849,-47.112
+P04,SAE Planning Bootcamp,0.68,330,272,57.852,68.047,10.116,0.227,0.824,-45.273
+P02,CDE/LDE Competition Readiness,0.7,328,267,57.607,69.09,11.231,0.253,0.814,-44.695
+P07,Grant-Funded Innovation Showcase,0.71,348,299,58.003,69.748,11.273,0.267,0.859,-44.276
+P06,Alumni Mentor Connection Pilot,0.66,376,312,58.377,66.765,8.44,0.221,0.83,-43.926
+P01,Agriscience Fair Research Prep,0.72,374,316,57.958,70.724,12.583,0.291,0.845,-42.856

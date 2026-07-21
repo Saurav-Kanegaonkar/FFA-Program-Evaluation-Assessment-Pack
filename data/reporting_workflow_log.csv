@@ -1,0 +1,169 @@
+workflow_item_id,requested_date,completed_date,due_date,stakeholder_group,deliverable_type,template_reused,cycle_time_days,on_time,rework_required,documentation_updated
+WF0001,2025-10-14,2025-10-16,2025-10-18,foundation,survey launch QA,False,2,True,True,False
+WF0002,2026-01-05,2026-01-07,2026-01-09,executive leadership,state advisor extract,True,2,True,True,True
+WF0003,2026-03-09,2026-03-14,2026-03-20,foundation,literature scan memo,True,5,True,False,True
+WF0004,2025-11-23,2025-12-02,2025-12-03,foundation,program director pulse report,False,9,True,False,True
+WF0005,2026-04-07,2026-04-15,2026-04-13,foundation,data completeness exception log,False,8,False,False,False
+WF0006,2026-01-22,2026-01-30,2026-02-03,education programs,literature scan memo,False,8,True,False,True
+WF0007,2026-02-04,2026-02-07,2026-02-10,foundation,state advisor extract,False,3,True,False,False
+WF0008,2025-10-16,2025-10-18,2025-10-22,education programs,state advisor extract,True,2,True,False,True
+WF0009,2025-11-18,2025-11-22,2025-11-20,state associations,state advisor extract,False,4,False,True,True
+WF0010,2025-11-19,2025-11-25,2025-11-24,foundation,rubric coding QA,False,6,False,False,False
+WF0011,2025-10-31,2025-11-04,2025-11-06,foundation,funder outcome table,False,4,True,False,False
+WF0012,2025-10-30,2025-11-03,2025-11-05,teacher advisors,program director pulse report,False,4,True,True,True
+WF0013,2025-11-30,2025-12-02,2025-12-02,state associations,state advisor extract,True,2,True,False,True
+WF0014,2025-09-08,2025-09-10,2025-09-11,state associations,survey launch QA,False,2,True,False,True
+WF0015,2026-01-23,2026-02-02,2026-02-02,education programs,literature scan memo,False,10,True,False,False
+WF0016,2026-01-26,2026-01-31,2026-02-02,education programs,survey launch QA,True,5,True,False,True
+WF0017,2025-10-13,2025-10-21,2025-10-24,teacher advisors,board-ready findings deck,True,8,True,False,True
+WF0018,2025-11-09,2025-11-22,2025-11-20,teacher advisors,board-ready findings deck,False,13,False,False,True
+WF0019,2026-03-08,2026-03-12,2026-03-16,state associations,rubric coding QA,True,4,True,True,True
+WF0020,2026-04-06,2026-04-17,2026-04-16,executive leadership,board-ready findings deck,True,11,False,False,False
+WF0021,2026-03-07,2026-03-19,2026-03-15,executive leadership,literature scan memo,False,12,False,False,True
+WF0022,2026-02-16,2026-02-24,2026-02-26,teacher advisors,literature scan memo,True,8,True,False,True
+WF0023,2026-01-27,2026-02-02,2026-02-03,foundation,funder outcome table,False,6,True,False,False
+WF0024,2025-10-12,2025-10-18,2025-10-24,teacher advisors,literature scan memo,True,6,True,True,False
+WF0025,2025-09-14,2025-09-21,2025-09-23,teacher advisors,program director pulse report,True,7,True,False,False
+WF0026,2026-01-03,2026-01-04,2026-01-10,teacher advisors,survey launch QA,True,1,True,False,True
+WF0027,2025-12-12,2025-12-13,2025-12-16,education programs,data completeness exception log,True,1,True,False,True
+WF0028,2026-04-01,2026-04-06,2026-04-08,executive leadership,funder outcome table,True,5,True,False,True
+WF0029,2025-12-31,2026-01-01,2026-01-04,teacher advisors,survey launch QA,True,1,True,False,False
+WF0030,2026-03-12,2026-03-20,2026-03-20,foundation,literature scan memo,True,8,True,False,True
+WF0031,2026-01-21,2026-01-29,2026-01-31,foundation,literature scan memo,True,8,True,False,True
+WF0032,2026-03-03,2026-03-04,2026-03-08,education programs,survey launch QA,True,1,True,False,True
+WF0033,2025-10-02,2025-10-09,2025-10-11,executive leadership,literature scan memo,True,7,True,True,True
+WF0034,2026-03-11,2026-03-19,2026-03-18,teacher advisors,program director pulse report,False,8,False,False,False
+WF0035,2026-03-11,2026-03-12,2026-03-14,executive leadership,state advisor extract,True,1,True,True,True
+WF0036,2025-09-15,2025-09-16,2025-09-24,foundation,program director pulse report,True,1,True,True,False
+WF0037,2025-10-24,2025-10-30,2025-11-01,executive leadership,literature scan memo,True,6,True,False,False
+WF0038,2025-11-24,2025-11-25,2025-11-29,state associations,state advisor extract,True,1,True,False,True
+WF0039,2025-09-12,2025-09-16,2025-09-22,teacher advisors,literature scan memo,True,4,True,False,True
+WF0040,2026-03-12,2026-03-18,2026-03-19,foundation,funder outcome table,False,6,True,False,True
+WF0041,2025-10-02,2025-10-08,2025-10-10,foundation,program director pulse report,False,6,True,False,True
+WF0042,2026-02-09,2026-02-16,2026-02-23,teacher advisors,board-ready findings deck,True,7,True,False,False
+WF0043,2026-01-15,2026-01-19,2026-01-20,teacher advisors,state advisor extract,False,4,True,False,False
+WF0044,2026-03-21,2026-03-22,2026-03-27,state associations,state advisor extract,True,1,True,False,True
+WF0045,2025-11-19,2025-11-27,2025-11-25,executive leadership,program director pulse report,False,8,False,False,False
+WF0046,2025-11-20,2025-11-24,2025-11-26,state associations,funder outcome table,False,4,True,True,False
+WF0047,2025-12-02,2025-12-09,2025-12-07,teacher advisors,rubric coding QA,False,7,False,True,False
+WF0048,2026-02-14,2026-02-17,2026-02-22,executive leadership,program director pulse report,True,3,True,False,True
+WF0049,2026-03-10,2026-03-12,2026-03-12,state associations,state advisor extract,True,2,True,False,False
+WF0050,2025-10-06,2025-10-07,2025-10-14,executive leadership,rubric coding QA,True,1,True,False,True
+WF0051,2025-10-29,2025-11-01,2025-11-05,foundation,rubric coding QA,True,3,True,False,True
+WF0052,2026-01-06,2026-01-08,2026-01-11,executive leadership,rubric coding QA,True,2,True,False,True
+WF0053,2025-11-27,2025-12-03,2025-12-02,state associations,survey launch QA,False,6,False,False,True
+WF0054,2026-04-06,2026-04-08,2026-04-09,foundation,state advisor extract,True,2,True,False,True
+WF0055,2026-01-04,2026-01-12,2026-01-12,teacher advisors,literature scan memo,True,8,True,False,True
+WF0056,2026-04-07,2026-04-12,2026-04-16,state associations,program director pulse report,True,5,True,False,False
+WF0057,2025-10-02,2025-10-10,2025-10-12,state associations,literature scan memo,True,8,True,False,True
+WF0058,2026-02-02,2026-02-10,2026-02-11,teacher advisors,literature scan memo,True,8,True,True,True
+WF0059,2026-03-05,2026-03-06,2026-03-10,executive leadership,rubric coding QA,True,1,True,False,True
+WF0060,2026-03-10,2026-03-17,2026-03-19,foundation,literature scan memo,True,7,True,False,False
+WF0061,2025-12-08,2025-12-19,2025-12-21,foundation,board-ready findings deck,True,11,True,False,True
+WF0062,2026-01-20,2026-01-21,2026-01-24,foundation,data completeness exception log,False,1,True,True,True
+WF0063,2025-12-14,2025-12-15,2025-12-22,foundation,rubric coding QA,True,1,True,False,False
+WF0064,2026-03-21,2026-03-23,2026-03-28,state associations,rubric coding QA,True,2,True,False,False
+WF0065,2025-11-04,2025-11-10,2025-11-12,foundation,program director pulse report,True,6,True,False,False
+WF0066,2025-11-12,2025-11-17,2025-11-16,teacher advisors,survey launch QA,False,5,False,True,False
+WF0067,2025-10-06,2025-10-11,2025-10-10,state associations,state advisor extract,True,5,False,False,False
+WF0068,2026-02-09,2026-02-14,2026-02-12,foundation,survey launch QA,False,5,False,True,True
+WF0069,2025-09-25,2025-09-28,2025-10-04,education programs,funder outcome table,True,3,True,True,True
+WF0070,2025-10-25,2025-10-29,2025-10-30,foundation,state advisor extract,True,4,True,True,False
+WF0071,2026-02-10,2026-02-16,2026-02-22,teacher advisors,literature scan memo,True,6,True,False,True
+WF0072,2026-01-17,2026-01-20,2026-01-21,executive leadership,rubric coding QA,True,3,True,False,True
+WF0073,2026-01-24,2026-01-28,2026-02-01,teacher advisors,funder outcome table,False,4,True,True,False
+WF0074,2025-10-26,2025-11-02,2025-11-06,foundation,board-ready findings deck,True,7,True,False,False
+WF0075,2025-11-14,2025-11-15,2025-11-20,foundation,state advisor extract,True,1,True,False,True
+WF0076,2025-09-21,2025-09-22,2025-09-26,education programs,survey launch QA,False,1,True,False,True
+WF0077,2025-10-17,2025-10-18,2025-10-24,executive leadership,survey launch QA,True,1,True,False,True
+WF0078,2025-12-25,2026-01-03,2026-01-08,education programs,board-ready findings deck,True,9,True,False,True
+WF0079,2025-11-28,2025-12-05,2025-12-06,executive leadership,rubric coding QA,False,7,True,True,True
+WF0080,2026-01-04,2026-01-13,2026-01-10,education programs,funder outcome table,True,9,False,False,False
+WF0081,2026-01-14,2026-01-27,2026-01-27,executive leadership,board-ready findings deck,False,13,True,False,True
+WF0082,2026-01-17,2026-01-23,2026-01-25,education programs,funder outcome table,False,6,True,False,True
+WF0083,2025-12-26,2026-01-06,2026-01-07,teacher advisors,board-ready findings deck,False,11,True,True,False
+WF0084,2025-09-10,2025-09-15,2025-09-16,education programs,funder outcome table,False,5,True,False,True
+WF0085,2025-10-16,2025-10-17,2025-10-22,education programs,data completeness exception log,True,1,True,False,True
+WF0086,2026-02-28,2026-03-03,2026-03-07,education programs,funder outcome table,True,3,True,False,True
+WF0087,2026-01-10,2026-01-13,2026-01-13,executive leadership,state advisor extract,False,3,True,True,False
+WF0088,2025-09-16,2025-09-22,2025-09-21,teacher advisors,funder outcome table,False,6,False,False,False
+WF0089,2025-12-25,2025-12-29,2026-01-01,teacher advisors,program director pulse report,False,4,True,False,True
+WF0090,2025-11-23,2025-11-25,2025-11-29,education programs,data completeness exception log,True,2,True,False,True
+WF0091,2025-09-09,2025-09-15,2025-09-12,education programs,survey launch QA,False,6,False,False,False
+WF0092,2025-09-08,2025-09-13,2025-09-10,foundation,state advisor extract,False,5,False,False,False
+WF0093,2025-09-14,2025-09-15,2025-09-16,teacher advisors,state advisor extract,True,1,True,False,False
+WF0094,2025-10-12,2025-10-24,2025-10-23,foundation,literature scan memo,True,12,False,False,True
+WF0095,2025-09-27,2025-10-03,2025-10-09,teacher advisors,literature scan memo,True,6,True,False,True
+WF0096,2026-03-21,2026-03-27,2026-03-29,executive leadership,literature scan memo,True,6,True,False,True
+WF0097,2026-04-05,2026-04-11,2026-04-12,state associations,rubric coding QA,True,6,True,False,True
+WF0098,2025-11-18,2025-11-24,2025-11-28,state associations,program director pulse report,True,6,True,False,True
+WF0099,2025-12-11,2025-12-12,2025-12-20,state associations,funder outcome table,True,1,True,False,False
+WF0100,2025-11-05,2025-11-17,2025-11-13,executive leadership,literature scan memo,False,12,False,False,False
+WF0101,2025-12-11,2025-12-13,2025-12-16,executive leadership,survey launch QA,True,2,True,False,True
+WF0102,2025-10-10,2025-10-16,2025-10-20,foundation,board-ready findings deck,True,6,True,False,True
+WF0103,2026-01-25,2026-01-26,2026-01-28,teacher advisors,state advisor extract,True,1,True,False,True
+WF0104,2026-03-24,2026-03-30,2026-04-07,teacher advisors,board-ready findings deck,True,6,True,False,True
+WF0105,2025-09-05,2025-09-14,2025-09-16,teacher advisors,board-ready findings deck,True,9,True,False,True
+WF0106,2025-09-06,2025-09-12,2025-09-12,teacher advisors,program director pulse report,False,6,True,True,True
+WF0107,2026-02-25,2026-03-02,2026-03-05,executive leadership,funder outcome table,False,5,True,False,False
+WF0108,2025-09-30,2025-10-02,2025-10-10,state associations,program director pulse report,True,2,True,False,True
+WF0109,2026-02-09,2026-02-13,2026-02-13,education programs,rubric coding QA,True,4,True,False,False
+WF0110,2025-11-28,2025-12-05,2025-12-09,executive leadership,literature scan memo,False,7,True,False,True
+WF0111,2025-12-31,2026-01-04,2026-01-04,education programs,state advisor extract,False,4,True,False,False
+WF0112,2025-11-06,2025-11-11,2025-11-09,foundation,data completeness exception log,True,5,False,False,True
+WF0113,2025-10-26,2025-10-27,2025-10-30,foundation,rubric coding QA,True,1,True,False,True
+WF0114,2026-03-26,2026-03-28,2026-04-01,teacher advisors,data completeness exception log,True,2,True,False,True
+WF0115,2025-09-27,2025-10-01,2025-10-05,education programs,rubric coding QA,False,4,True,False,True
+WF0116,2026-04-03,2026-04-08,2026-04-12,foundation,program director pulse report,True,5,True,False,False
+WF0117,2025-12-24,2026-01-05,2026-01-03,executive leadership,board-ready findings deck,False,12,False,False,False
+WF0118,2025-10-26,2025-11-01,2025-11-01,executive leadership,survey launch QA,True,6,True,False,True
+WF0119,2026-01-09,2026-01-21,2026-01-20,teacher advisors,board-ready findings deck,True,12,False,False,True
+WF0120,2026-02-09,2026-02-11,2026-02-18,education programs,funder outcome table,True,2,True,False,True
+WF0121,2025-10-04,2025-10-06,2025-10-12,foundation,funder outcome table,True,2,True,False,False
+WF0122,2025-09-24,2025-09-28,2025-09-27,teacher advisors,data completeness exception log,True,4,False,False,False
+WF0123,2026-02-08,2026-02-13,2026-02-13,executive leadership,rubric coding QA,False,5,True,True,False
+WF0124,2026-02-27,2026-03-01,2026-03-05,foundation,data completeness exception log,True,2,True,False,True
+WF0125,2025-11-19,2025-12-03,2025-11-29,teacher advisors,board-ready findings deck,True,14,False,False,False
+WF0126,2025-10-27,2025-10-29,2025-11-01,education programs,survey launch QA,True,2,True,False,False
+WF0127,2025-12-10,2025-12-13,2025-12-24,foundation,board-ready findings deck,True,3,True,True,True
+WF0128,2025-09-20,2025-09-23,2025-09-24,state associations,state advisor extract,True,3,True,False,True
+WF0129,2025-12-29,2026-01-06,2026-01-04,education programs,data completeness exception log,False,8,False,True,False
+WF0130,2025-09-03,2025-09-07,2025-09-10,state associations,survey launch QA,True,4,True,False,False
+WF0131,2026-01-21,2026-01-25,2026-01-28,state associations,funder outcome table,True,4,True,False,True
+WF0132,2025-12-12,2025-12-22,2025-12-26,education programs,board-ready findings deck,False,10,True,False,False
+WF0133,2025-11-10,2025-11-12,2025-11-19,state associations,program director pulse report,False,2,True,False,False
+WF0134,2025-11-07,2025-11-18,2025-11-18,state associations,board-ready findings deck,True,11,True,False,True
+WF0135,2025-09-04,2025-09-09,2025-09-12,teacher advisors,funder outcome table,True,5,True,True,False
+WF0136,2026-01-30,2026-02-01,2026-02-01,executive leadership,data completeness exception log,True,2,True,True,True
+WF0137,2025-11-26,2025-12-10,2025-12-07,executive leadership,board-ready findings deck,False,14,False,False,False
+WF0138,2025-12-16,2025-12-19,2025-12-21,foundation,survey launch QA,False,3,True,False,True
+WF0139,2026-03-11,2026-03-12,2026-03-17,education programs,state advisor extract,True,1,True,False,True
+WF0140,2026-03-04,2026-03-11,2026-03-07,foundation,survey launch QA,False,7,False,False,True
+WF0141,2025-09-01,2025-09-03,2025-09-07,education programs,state advisor extract,False,2,True,True,False
+WF0142,2025-11-19,2025-11-25,2025-11-26,state associations,rubric coding QA,False,6,True,False,True
+WF0143,2025-11-05,2025-11-10,2025-11-11,teacher advisors,program director pulse report,True,5,True,False,True
+WF0144,2026-01-09,2026-01-13,2026-01-18,state associations,program director pulse report,True,4,True,False,True
+WF0145,2026-04-01,2026-04-04,2026-04-08,education programs,funder outcome table,False,3,True,True,True
+WF0146,2026-03-11,2026-03-19,2026-03-17,teacher advisors,program director pulse report,True,8,False,False,True
+WF0147,2026-01-02,2026-01-05,2026-01-09,state associations,rubric coding QA,True,3,True,False,True
+WF0148,2025-12-28,2025-12-30,2026-01-03,executive leadership,data completeness exception log,True,2,True,True,False
+WF0149,2026-01-08,2026-01-09,2026-01-13,state associations,data completeness exception log,True,1,True,False,True
+WF0150,2025-12-08,2025-12-09,2025-12-14,executive leadership,data completeness exception log,True,1,True,False,True
+WF0151,2025-09-04,2025-09-07,2025-09-10,executive leadership,survey launch QA,True,3,True,False,True
+WF0152,2025-10-01,2025-10-08,2025-10-12,teacher advisors,literature scan memo,True,7,True,True,False
+WF0153,2026-03-29,2026-04-06,2026-04-06,foundation,literature scan memo,True,8,True,False,True
+WF0154,2025-11-09,2025-11-18,2025-11-18,executive leadership,literature scan memo,False,9,True,False,True
+WF0155,2026-02-21,2026-02-24,2026-03-01,teacher advisors,rubric coding QA,False,3,True,False,False
+WF0156,2026-02-22,2026-02-26,2026-02-25,executive leadership,state advisor extract,False,4,False,True,True
+WF0157,2025-12-09,2025-12-13,2025-12-17,education programs,rubric coding QA,True,4,True,False,True
+WF0158,2026-03-12,2026-03-13,2026-03-19,foundation,survey launch QA,True,1,True,False,True
+WF0159,2026-03-13,2026-03-19,2026-03-23,foundation,program director pulse report,True,6,True,False,True
+WF0160,2025-10-06,2025-10-12,2025-10-13,state associations,survey launch QA,True,6,True,False,False
+WF0161,2026-02-12,2026-02-16,2026-02-17,state associations,state advisor extract,False,4,True,False,False
+WF0162,2025-09-25,2025-09-29,2025-09-30,state associations,funder outcome table,True,4,True,False,True
+WF0163,2025-11-20,2025-11-28,2025-12-01,teacher advisors,board-ready findings deck,True,8,True,False,True
+WF0164,2025-10-20,2025-10-22,2025-10-27,foundation,rubric coding QA,True,2,True,False,False
+WF0165,2025-12-08,2025-12-09,2025-12-11,foundation,state advisor extract,True,1,True,False,False
+WF0166,2026-03-19,2026-03-23,2026-03-25,foundation,funder outcome table,True,4,True,False,True
+WF0167,2026-02-06,2026-02-07,2026-02-08,teacher advisors,state advisor extract,True,1,True,False,False
+WF0168,2025-09-23,2025-09-26,2025-09-26,education programs,state advisor extract,False,3,True,False,False
